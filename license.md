@@ -203,4 +203,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Phantom Blade Zero · Updated 2026-12-01 · Shared under the MIT License*
+*Phantom Blade Zero · Updated 2026-12-02 · Shared under the MIT License*
