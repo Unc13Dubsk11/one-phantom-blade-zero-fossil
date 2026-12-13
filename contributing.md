@@ -203,6 +203,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Phantom Blade Zero · Updated 2026-12-12 · Shared under the MIT License*
+*Phantom Blade Zero · Updated 2026-12-13 · Shared under the MIT License*
 
-<!-- last reviewed 2026-12-12 -->
+<!-- last reviewed 2026-12-13 -->
